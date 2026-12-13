@@ -159,3 +159,4 @@ npm rebuild better-sqlite3 --ignore-scripts=false
 ## License
 
 This repository is for students of [Software Factories for Real Engineers](https://www.aihero.dev/cohorts/software-factories-for-real-engineers-xdy1m). All rights reserved.
+<!-- scratch: oc browser test -->
